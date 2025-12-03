@@ -1,0 +1,20 @@
+{
+  "name": "engse207-week3-monolithic",
+  "version": "1.0.0",
+  "description": "ENGSE207 Week 3 - Monolithic Architecture Task Board",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.0",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
